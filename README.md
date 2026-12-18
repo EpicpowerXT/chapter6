@@ -32,4 +32,5 @@ python app.py
 ```
 
 ## 4. ผลการทำงาน (Screenshots)
-\<img width="1917" height="1078" alt="Screenshot 2026-12-18 103925" src="https://github.com/user-attachments/assets/bf6f503d-6453-48bd-a934-281723132913" />
+<img width="1917" height="1078" alt="Screenshot 2026-12-18 103925" src="https://github.com/user-attachments/assets/97bbaabb-9371-4862-9c9d-065884d6bd4b" />
+
