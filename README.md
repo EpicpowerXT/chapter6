@@ -1,3 +1,6 @@
+<img width="1917" height="1077" alt="Screenshot 2026-12-18 092118" src="https://github.com/user-attachments/assets/82ef76a7-4128-41bb-b377-d78d79e7f6f7" />
+<img width="1153" height="717" alt="Screenshot 2026-12-18 092921" src="https://github.com/user-attachments/assets/626ff5f6-6222-41dc-8237-722a305c85ab" />
+<img width="1911" height="1001" alt="Screenshot 2026-12-18 100224" src="https://github.com/user-attachments/assets/13933e26-7dd1-42cb-a9c2-cb9ddd42de8a" />
 ชื่อ-นามสกุล นายชนาดม ราชเจริญ
 # Fashion Object Detection (Chapter 6)
 
