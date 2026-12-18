@@ -32,5 +32,4 @@ python app.py
 ```
 
 ## 4. ผลการทำงาน (Screenshots)
-![ผลลัพธ์ 1](screenshots/result1.png)
-![ผลลัพธ์ 2](screenshots/result2.png)
+\<img width="1917" height="1078" alt="Screenshot 2026-12-18 103925" src="https://github.com/user-attachments/assets/bf6f503d-6453-48bd-a934-281723132913" />
